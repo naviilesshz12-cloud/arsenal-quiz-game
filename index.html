@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsenal Quiz Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>Arsenal Quiz</h1>
+            <p>Test your knowledge of the Gunners!</p>
+            <button id="start-btn" class="btn primary-btn">Kick Off</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen hidden">
+            <div class="header">
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div class="stats">
+                    <span id="timer">15</span>
+                    <span id="score-display">Score: 0</span>
+                </div>
+            </div>
+            <div id="question-container">
+                <h2 id="question-text">Question goes here</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options injected via JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen hidden">
+            <h2>Full Time!</h2>
+            <p id="final-message">Well Played!</p>
+            <div class="final-score">
+                <span id="final-score-value">0</span> / <span id="total-questions">15</span>
+            </div>
+            <div class="actions">
+                <button id="restart-btn" class="btn secondary-btn">Play Again</button>
+                <button id="share-btn" class="btn primary-btn">Share Score</button>
+            </div>
+        </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
